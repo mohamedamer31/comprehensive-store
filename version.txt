@@ -1,2 +1,2 @@
-2.0
+1.9
 https://github.com/mohamedamer31/comprehensive-store/releases/download/1.8/comprehensive_store_v.1.8_.ppk
