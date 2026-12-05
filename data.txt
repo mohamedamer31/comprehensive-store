@@ -1,4 +1,3 @@
-hello avry one 
 # Android
 ## الساعات الناطقة
 say the time
@@ -194,6 +193,9 @@ https://apps.apple.com/us/app/cash-reader-bill-identifier/id
 
 Sullivan+
 https://apps.apple.com/us/app/sullivan/id1475001234
+
+Tech-Freedom 
+https://testflight.apple.com/join/Q14mM7Pn  link
 
 # Windows
 ## تطبيقات أسلامية
