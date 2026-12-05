@@ -1,0 +1,407 @@
+# Android
+## الساعات الناطقة
+say the time
+https://play.google.com/store/apps/details?id=com.proveniosoftware.saythetime
+
+DVBeep
+https://play.google.com/store/apps/details?id=dimonvideo.beep
+
+## برامج vbn
+HotspotShield VPN: Fast Proxy
+https://play.google.com/store/apps/details?id=hotspotshield.android.vpn&hl=en&gl=US
+
+Psiphon pro
+https://play.google.com/store/apps/details?id=com.psiphon3.subscription
+
+Turbo VPN
+https://play.google.com/store/apps/details?id=free.vpn.unblock.proxy.turbovpn
+
+Turbo VPN Lite
+https://play.google.com/store/apps/details?id=free.vpn.unblock.proxy.turbovpn.lite
+
+## تطبيقات متصفحات الإنترنت
+Firefox
+https://play.google.com/store/apps/details?id=org.mozilla.firefox
+
+Microsoft Edge
+https://play.google.com/store/apps/details?id=com.microsoft.emmx
+
+Opera Browser
+https://play.google.com/store/apps/details?id=com.opera.browser
+
+## تطبيقات الهاتف
+Simple Dialer
+https://play.google.com/store/apps/details?id=com.simplemobiletools.dialer
+
+True Phone
+https://play.google.com/store/apps/details?id=com.mmcallsapp.truephone.android
+
+Truecaller
+https://play.google.com/store/apps/details?id=com.truecaller
+
+## تطبيقات الموسيقى
+SoundCloud
+https://play.google.com/store/apps/details?id=com.soundcloud.android
+
+Spotify
+https://play.google.com/store/apps/details?id=com.spotify.music
+
+Deezer
+https://play.google.com/store/apps/details?id=deezer.android.app
+
+## إدارة البريد الإلكتروني
+Samsung Email
+https://play.google.com/store/apps/details?id=com.samsung.android.email.provider
+
+Outlook
+https://play.google.com/store/apps/details?id=com.microsoft.office.outlook
+
+## تطبيقات للتحميل من السوشيال ميديا
+snaptube
+https://dl.tecwindow.net/Android/Snaptube_v_7.36.0.apk
+
+Videoder
+https://tecwindow.net/download/Videoder_Premium_v14.4.3_160_.apk
+
+YMusic
+https://apkdrive.io/static/apk/4294_ymusic.apk
+
+zedge
+https://play.google.com/store/apps/details?id=net.zedge.android&hl=en
+
+# i o s
+## العاب
+Blind Drive
+https://apps.apple.com/us/app/blind-drive/id964294239
+
+a Blind Legend
+https://apps.apple.com/us/app/a-blind-legend/id973483154
+
+Hold the Line
+https://apps.apple.com/jo/app/hold-the-line-audio-game/id6831307832
+
+TableEx
+https://apps.apple.com/us/app/tableex/id6744582123
+
+Coswars.
+https://apps.apple.com/us/app/coswars/id6826578557
+
+Iron Crown Kingdom.
+https://apps.apple.com/app/id6819543420
+
+Beat The Bluff.
+https://apps.apple.com/us/app/beat-the-bluff/id6808942586
+
+Shoot for the Stars:
+https://apps.apple.com/br/app/shoot-for-the-stars-journey/id6771251009
+
+Last Man Standing
+https://testflight.apple.com/join/7RAVD7Mz
+
+FEER،
+https://apps.apple.com/app/feer/id1422421760
+
+## تطبيقات البريد
+Outlook
+https://apps.apple.com/us/app/microsoft-outlook/id951937596
+
+## تطبيقات الفيديو
+Netflix
+https://apps.apple.com/us/app/netflix/id363590051
+
+WATCH IT
+https://apps.apple.com/eg/app/watch-it-drama-movies/id1462196003
+
+ﺷﺎﻫﺪ
+https://apps.apple.com/us/app/shahid-%EF%BA%B7%EF%BA%8E%EF%BB%AB%EF%BA%AA/id879915134
+
+## تسجيل وتعديل الصوت
+bossjock
+https://apps.apple.com/sa/app/bossjock-jr/id826651276
+
+AudioShare
+https://apps.apple.com/us/app/audioshare/id543859300
+
+RecorderHQ
+https://apps.apple.com/us/app/recorderhq-recorder-for-cloud/
+
+TwistedWave Audio Editor
+https://apps.apple.com/us/app/twistedwave-audio-editor/id401
+
+Hokusai Audio Editor
+https://apps.apple.com/us/app/hokusai-audio-editor/id4320797
+
+Backpack Studio
+https://apps.apple.com/sa/app/backpack-studio/id1438882186
+
+Voice Recorder & Notes Pro
+https://apps.apple.com/app/id492995106
+
+## تطبيقات الموسيقى
+Apple Music
+https://apps.apple.com/us/app/apple-music/id1108187390
+
+SoundCloud
+https://apps.apple.com/us/app/soundcloud-discover-new-music/
+
+Spotify
+https://apps.apple.com/us/app/spotify-music-and-podcasts/id3
+
+Deezer
+https://apps.apple.com/qa/app/deezer-%D9%85%D8%B4%D8%BA%D9%8
+
+## تطبيقات رفع ومشاركة الملفات.
+iCloud Drive
+https://apps.apple.com/us/app/icloud-drive/id1070072560
+
+Microsoft OneDrive
+https://apps.apple.com/us/app/microsoft-onedrive/id477537958
+
+Dropbox
+https://apps.apple.com/us/app/dropbox-cloud-files-storage/id
+
+MEGA
+https://apps.apple.com/gb/app/mega/id706857885
+
+## تطبيقات للمكفوفين
+Clew
+https://apps.apple.com/app/id1268077870
+
+Seeing AI
+https://apps.apple.com/us/app/seeing-ai/id999062298
+
+Envision AI
+https://apps.apple.com/us/app/envision-ai/id1268632314
+
+كن عيني
+https://apps.apple.com/app/apple-store/id905177575
+
+Capti
+https://apps.apple.com/us/app/capti-voice/id437052502
+
+Lazarillo
+https://apps.apple.com/us/app/lazarillo-accessible-gps/id113
+
+إعرفلي
+https://apps.apple.com/eg/app/e3rafli-%D8%A5%D8%B9%D8%B1%D9%
+
+TapTapSee
+https://apps.apple.com/us/app/taptapsee/id567635020
+
+Cash Reader
+https://apps.apple.com/us/app/cash-reader-bill-identifier/id
+
+Sullivan+
+https://apps.apple.com/us/app/sullivan/id1475001234
+
+# Windows
+## تطبيقات أسلامية
+مصحف نور
+https://archive.org/download/anharaljana_gmail_Noor/Noor.rar
+
+قرآني
+https://github.com/baaziznasser/qurani/releases/download/v1.2/qurani_V1.2.zip
+
+البيان
+https://github.com/tecwindow/albayan/releases/download/3.0.1/AlbayanV3.0.1.exe%20%20focused
+
+## برامج الموسيقى والعزف.
+music studio.
+https://dl.sofeh.com/download/setup-musicstudio940.zip
+
+## تطبيقات وصف الصور وقراءة ملفات الpdf.
+كن عيني
+https://apps.microsoft.com/detail/9msw46ltdwgf
+
+ScribeMe
+https://www.microsoft.com/store/productId/9NWBR4K0FM5X?ocid=pdpshare
+
+Tech Freedom
+https://apps.microsoft.com/detail/9ngfsf4hp1sk?ocid=pdpshare&hl=en-us&gl=US
+
+## إصدارات ويندوز
+windows  talking
+talking windows7 X64
+http://archive.org/download/TalkingWin7PEX64V1_201512/Talking_Win7PE_x64_v1.ISO/
+
+talking windows7 X86
+https://archive.org/download/TalkingWin7PEX86V1_201706/Talking_Win7PE_x86_v1.ISO
+
+talking windows10 X64
+https://archive.org/download/Talking-Win10PE-by-tecwindow/Talking-Win10PE/win10PE-64bit.exe
+
+talking windows10 X86
+https://archive.org/download/Talking-Win10PE-by-tecwindow/Talking-Win10PE/Win10PE-32bit.exe
+
+Windows XP
+Windows XP Professional X64
+https://archive.org/download/WindowsXPProfessional64BitCorporateEdition/Windows%20XP%20Professional%2064-bit%20Corporate%20Edition%28CD%20Key%20VCFQD-V9FX9-46WVH-K3CD4-4J3JM%29.iso
+
+Windows XP Professional X86
+https://archive.org/download/WinXPProSP3x86/en_windows_xp_professional_with_service_pack_3_x86_cd_vl_x14-73974.iso
+
+windows7
+windows7 Professional English X64
+https://archive.org/download/ms-windows7-by-TecWindow/windows7/windows7-x64bit.iso
+
+windows7 Professional English X86
+https://archive.org/download/ms-windows7-by-TecWindow/windows7/windows7-x32bit.iso
+
+Windows8.1
+Windows8.1 English X64
+https://download843.mediafire.com/o7dyp3vo26ng/rl099y2r83eg9ke/en_windows_8.1_pro_vl_with_update_x64_dvd_6050880.iso
+
+Windows8.1 English X86
+https://download1510.mediafire.com/clntdi0chozg/u0gba780gcrhptr/en_windows_8.1_pro_vl_with_update_x86_dvd_6050918.iso
+
+Windows10
+Windows10 English x64
+https://drive.google.com/file/d/1kMXDZKp9aG3lrlW-rjkIuI9e0VXtIKI2/view?usp=drive_link
+
+Windows10 English X86
+https://drive.google.com/file/d/1Zs-MD7T_QyT8DCmk0yB0tUwvmUC-nPAO/view?usp=sharing
+
+Windows11
+Windows11 English X64
+https://drive.google.com/file/d/1Um9G6xZAVMHwYX_4kDGsV-bce_jqdshd/view?pli=1
+
+## تسجيل الشاشة
+AccsiCapture
+https://accsify.com/software/download?software=accp
+
+FastStone Capture
+https://www.faststonesoft.net/DN/FSCaptureSetup100.exe
+
+Camtasia Studio 8
+Camtasia Studio 8
+https://download.techsmith.com/camtasiastudio/enu/860/camtasia.exe
+
+OBS Studio
+OBS Studio X64
+https://cdn-fastly.obsproject.com/downloads/OBS-Studio-31.0.0-Windows-Installer.exe
+
+OBS Studio X86
+https://cdn-fastly.obsproject.com/downloads/OBS-Studio-27.2.4-Full-Installer-x86.exe
+
+## النسخ الاحتياطي والاستعادة
+Active@ Disk Image
+https://www.disk-image.com/downloads/DiskImageFreeSetup.exe
+
+Macrium Reflect FREE
+Macrium Reflect FREE Edition X64
+https://www.majorgeeks.com/mg/get/macrium_reflect_free_edition,3.html
+
+Macrium Reflect FREE Edition X86
+https://www.majorgeeks.com/mg/get/macrium_reflect_free_edition,1.html
+
+## متصفحات الانترنت
+Google Chrome
+Google Chrome X64
+https://dl.google.com/tag/s/appguid%3D%7B8A69D345-D564-463C-AFF1-A69D9E530F96%7D%26iid%3D%7B927FBF5F-AD75-8197-C580-72E4224110DD%7D%26lang%3Den%26browser%3D4%26usagestats%3D1%26appname%3DGoogle%2520Chrome%26needsadmin%3Dprefers%26ap%3Dx64-stable-statsdef_1%26installdataindex%3Dempty/chrome/install/ChromeStandaloneSetup64.exe
+
+Google Chrome X86
+https://dl.google.com/tag/s/appguid%3D%7B8A69D345-D564-463C-AFF1-A69D9E530F96%7D%26iid%3D%7B927FBF5F-AD75-8197-C580-72E4224110DD%7D%26lang%3Den%26browser%3D4%26usagestats%3D1%26appname%3DGoogle%2520Chrome%26needsadmin%3Dprefers%26ap%3Dstable-arch_x86-statsdef_1%26installdataindex%3Dempty/chrome/install/ChromeStandaloneSetup.exe
+
+Firefox
+Firefox X64
+https://download.mozilla.org/?product=firefox-latest-ssl&os=win64&lang=en-US
+
+Firefox X86
+https://download.mozilla.org/?product=firefox-latest-ssl&os=win&lang=en-US
+
+Opera
+Opera X64
+https://www.opera.com/download/get/?partner=www&opsys=Windows&arch=x64
+
+Opera X86
+https://www.opera.com/download/get/?partner=www&opsys=Windows
+
+brave
+brave x64bit.
+https://laptop-updates.brave.com/download/BRV010?bitness=64
+
+brave x86.
+https://laptop-updates.brave.com/latest/winia32
+
+Microsoft Edge
+Microsoft Edge
+https://c2rsetup.officeapps.live.com/c2r/downloadEdge.aspx?platform=Default&source=EdgeStablePage&Channel=Stable&language=en-gb&Consent=1&brand=M100
+
+# مواقع متنوعه
+gemini.
+https://gemini.google.com/app
+
+Chat GPT
+https://chat.openai.com/
+
+DALL·E
+https://labs.openai.com/
+
+Bing AI
+https://www.bing.com/search?q=Bing+AI&showconv=1&FORM=hpcodx
+
+LLaVA
+https://llava.hliu.cc/
+
+MusicLM
+https://aitestkitchen.withgoogle.com/experiments/music-lm
+
+ElevenLabs
+https://beta.elevenlabs.io/
+
+Poe
+https://poe.com/
+
+Character AI
+https://beta.character.ai/
+
+speak perfect
+https://speakperfect.co/
+
+نافذة التقنية
+https://tecwindow.net/ar/tecwindow.net
+
+مدونة نافذة التقنية
+https://tecwindow.net/blog
+
+youtube music
+https://music.youtube.com/
+
+youtube
+https://www.youtube.com/
+
+فيسبوك
+https://www.facebook.com/
+
+يلا شوط
+https://stad.yalla-shoot.io/y/
+
+كورة لايف
+https://1kooralive.live-kooora.com/
+
+نبض
+https://nabd.com/category/877-227ac9/%D8%B9%D8%A7%D8%AC%D9%8
+
+اختبار سرعة الإنترنت
+https://fast.com/
+
+SoundCloud
+https://soundcloud.com/discover
+
+Add-on store...
+https://addonstore.nvaccess.org
+
+ninite
+https://ninite.com/
+
+يلا كورة
+https://www.yallakora.com/
+
+عالم التقنية
+https://www.tech-wd.com/wd/
+
+x/twitter
+https://twitter.com/?lang=en
+
+البوابة العربية للأخبار التقنية
+https://aitnews.com/
