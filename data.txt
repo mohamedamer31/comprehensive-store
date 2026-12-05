@@ -1,4 +1,4 @@
-hello evry one 
+# OS
 # Android
 ## الساعات الناطقة
 say the time
