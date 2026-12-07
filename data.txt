@@ -408,9 +408,3 @@ https://twitter.com/?lang=en
 
 البوابة العربية للأخبار التقنية
 https://aitnews.com/
-
-# hi
-## ggg
-ggg
-https://kitab-download.kitab-almaknun.workers.dev/android
-  
